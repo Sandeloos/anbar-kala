@@ -28,11 +28,11 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.63.0",
-    "eslint": "10.14.0",
-    "globals": "17.14.0"
+    "@playwright/test": "1.65.2",
+    "eslint": "10.16.0",
+    "globals": "17.15.0"
   },
   "overrides": {
     "uuid": "11.1.1"
